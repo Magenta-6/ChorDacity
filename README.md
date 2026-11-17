@@ -1,11 +1,13 @@
-# ChorDacity
+# Chordacity
 This is a Drag'n Drop Midi Chord Selector
 
-They were created to work in MuLab and I’d be interested to know whether they will work in other DAWs.
-Ableton, Reaper or ProTools etc.
+It was created to work in MuLab and I’d be interested to know whether it will also work in other DAWs.
+Such as Ableton, Reaper or ProTools etc.
 
 The VST is a chord selector for dragging and dropping chords onto the piano roll of your DAW.
 It is created to be used in conjunction with my Polyglide-DreamSynth VST.
+
+![Description](image.png)
 
 # Instructions:
 You select a Root note and one of 24 flavours.
