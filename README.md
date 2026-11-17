@@ -6,7 +6,8 @@ Ableton, reaper or ProTools etc.
 
 The VST is a chord selector for dragging and dropping chords onto the piano roll of your DAW.
 
- You select a Root note and one of 24 flavours.
+# INSTRUCTIONS:
+You select a Root note and one of 24 flavours.
 So if you want a G maj7th you click on the first drop down to select G, and then click on the maj.7 button and drag it onto the Piano roll.
 There are a number of chord progressions that can be dragged and dropped also.
 
