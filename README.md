@@ -7,14 +7,17 @@ Such as Ableton, Reaper or ProTools etc.
 The VST is a chord selector for dragging and dropping chords onto the piano roll of your DAW.
 It is created to be used in conjunction with my Polyglide-DreamSynth VST.
 
-![Description](image.png)
+![Description](images/Chordacity_GUI.jpg)
 
 # Instructions:
 You select a Root note and one of 24 flavours.
 So if you want a G maj.7th you click on the first drop down to select G, 
       and then click on the maj.7 button, and 
       drag it onto the Piano roll.
+![Description](images/MulabPianoRoll.jpg)
       
 There are a number of chord progressions that can be dragged and dropped also.
+![Description](images/Progressions-Dropdown.jpg)
 
 There is also a dropdown to select 1st, 2nd and 3rd  inversions for each chord.
+![Description](images/Inversion-Dropdown.jpg)
