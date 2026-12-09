@@ -18,6 +18,7 @@ So if you want a G maj.7th you click on the first drop down to select G,
       
 There are a number of chord progressions that can be dragged and dropped also.
 ![Description](images/Progressions-Dropdown.jpg)
+![Description](images/Progressions-Dropdown-2.jpg)
 
 There is also a dropdown to select 1st, 2nd and 3rd  inversions for each chord.
 ![Description](images/Inversion-Dropdown.jpg)
